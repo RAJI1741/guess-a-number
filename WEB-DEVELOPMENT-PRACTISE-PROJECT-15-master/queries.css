@@ -1,0 +1,162 @@
+@media (max-width: 186em) {
+  header {
+    position: relative;
+  }
+  .number {
+    position: absolute;
+    top: 26rem;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  body {
+    height: 100vh;
+  }
+}
+@media (max-width: 82em) {
+  .start,
+  .score,
+  .high-score,
+  .label-score,
+  .label-highscore {
+    font-size: 2.5rem;
+  }
+}
+@media (max-width: 77em) {
+  .full-content {
+    padding: 5rem;
+  }
+}
+@media (max-width: 75em) {
+  .full-content {
+    padding: 3rem;
+  }
+  .action {
+    gap: 30rem;
+  }
+}
+@media (max-width: 67em) {
+  .start,
+  .score,
+  .high-score,
+  .label-score,
+  .label-highscore {
+    font-size: 2rem;
+  }
+}
+@media (max-width: 61em) {
+  .start,
+  .score,
+  .high-score,
+  .label-score,
+  .label-highscore {
+    font-size: 1.5rem;
+  }
+  .guess-text {
+    padding: 0 9.6rem;
+    font-size: 4rem;
+  }
+  .number {
+    position: absolute;
+    top: 24rem;
+  }
+}
+@media (max-width: 54em) {
+  .action {
+    gap: 10rem;
+  }
+}
+@media (max-width: 49em) {
+  .guess-text {
+    font-size: 3rem;
+  }
+}
+@media (max-width: 42em) {
+  .action {
+    gap: 5rem;
+  }
+}
+@media (max-width: 39em) {
+  .guess-text {
+    font-size: 2rem;
+  }
+  .btn-again {
+    font-size: 2rem;
+  }
+  .start,
+  .score,
+  .high-score,
+  .label-score,
+  .label-highscore {
+    font-size: 1rem;
+  }
+  .guess {
+    font-size: 2rem;
+  }
+  .check {
+    font-size: 2rem;
+  }
+  .guess {
+    padding: 1.5rem;
+  }
+  .number {
+    top: 21rem;
+  }
+  .between {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 33em) {
+  .guess {
+    padding: 1rem;
+    width: 15rem;
+  }
+  .check {
+    font-size: 1.5rem;
+  }
+}
+@media (max-width: 29em) {
+  .guess-text {
+    font-size: 1.3rem;
+    margin-bottom: 3rem;
+  }
+  .btn-again {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+  .guess {
+    width: 13rem;
+  }
+  .number {
+    padding: 1rem;
+    font-size: 2rem;
+    top: 18.5rem;
+  }
+  .start {
+    margin-bottom: -0.1rem;
+  }
+  .action {
+    gap: 3rem;
+  }
+  .check {
+    padding: 1rem;
+    margin-top: 2rem;
+    margin-left: 1rem;
+  }
+}
+@media (max-width: 25em) {
+  .number {
+    top: 16.5rem;
+  }
+
+  html {
+    font-size: 50%;
+  }
+}
+@media (max-width: 22em) {
+  html {
+    font-size: 30%;
+  }
+  .number {
+    top: 16.5rem;
+  }
+}
